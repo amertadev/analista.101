@@ -1,0 +1,59 @@
+import AreaChart from "../components/AreaChart"
+import PieActiveArc from "../components/PieChart"
+
+# Overview
+
+Insight Wordpress adalah analisis pengunjung website [dataatunsoed.bem-unsoed.com](https://dataatunsoed.bem-unsoed.com) yang menggunakan plugin MonsterInsights, data ini up to date akan otomatis melakukan scraping setiap akhir bulan.
+
+## Line Chart
+
+<AreaChart />
+
+Data pada MonsterInsight dan disini terlihat beda pada simpulan angkanya, karena pada MonsterInsight rentang datanya dari 30 hari terakhir, sedangkan disini rentang datanya dari 1 bulan terakhir urut dari awal bulan hingga akhir bulan.
+
+## Pie Chart (Persentase)
+
+<PieActiveArc
+  data={[
+    { id: 0, value: 94, label: "Pengunjung Baru   94%" },
+    { id: 1, value: 6, label: "Pengunjung Lama    6%" },
+  ]}
+/>
+
+<PieActiveArc
+  data={[
+    { id: 0, value: 31, label: "Desktop     31%" },
+    { id: 1, value: 0, label: "Tablet    0%" },
+    { id: 2, value: 68, label: "Mobile       68%" },
+  ]}
+/>
+
+## Table
+
+|#|Negara|Pengunjung|
+|-|------|----------|
+|1.|Indonesia|507|
+|2.|Swedia|9|
+|3.|Amerika Serikat|7|
+|4.|Irlandia|6|
+|5.|Jepang|1|
+|6.|Timor Leste|1|
+
+|#|Referral|Pengunjung|
+|-|---|----------|
+|1.|instagram.com|91|
+|2.|twitter.com|65|
+|3.|facebook.com|19|
+
+|#|Halaman|Pengunjung|
+|-|-------|----------|
+|1.|[Forum Survei - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/forum-survei/)|196|
+|2.|[Beranda - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/)|187|
+|3.|[Daftar Database - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/daftar-database/)|59|
+|4.|[List Survei - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/list-survei/)|39|
+|5.|[Adira Aulia Putri - Perbedaan Asupan Lemak, Aktivitas Fisik, dan Kejadian Premenstrual Syndrome (PMS) pada Mahasiswi Pengguna Jasa Delivery Order Makanan dan Bukan Pengguna Jasa Delivery Order Makanan di Universitas Jenderal Soedirman - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/adiraa-perbedaan-ginekomensturasi-mahasiswi-kuliner-unsoed/)|34|
+|6.|[Ivan Darmawan - KUESIONER EVALUASI WEBSITE P3T LPPM UNSOED - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/ivand-kuesioner-evaluasi-website-p3t-lppm-unsoed/)|34|
+|7.|[Survei Minat dan Bakat Mahasiswa Baru Unsoed 2022 - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/survei-minat-dan-bakat-mahasiswa-baru-unsoed-2022/)|34|
+|8.|[Database Ekonomi Kreatif Mahasiswa - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/database-ekonomi-kreatif-mahasiswa/)|33|
+|9.|[Profil DataAtUnsoed - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/profil-dataatunsoed/)|29|
+|10.|[Survei Pengaruh Salah Jurusan Terhadap Studi - Data At Unsoed](http://dataatunsoed.bem-unsoed.com/survei-pengaruh-salah-jurusan-terhadap-studi/)|27|
